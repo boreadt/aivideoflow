@@ -1,0 +1,17 @@
+{"type": "run_start"}
+{"type": "node_status", "node_id": "p1", "status": "queued"}
+{"type": "node_status", "node_id": "s1", "status": "queued"}
+{"type": "node_status", "node_id": "g1", "status": "queued"}
+{"type": "node_status", "node_id": "p1", "status": "running"}
+{"type": "node_status", "node_id": "p1", "status": "running", "progress": {"phase": "stream", "text": "（DryRun 演示）已优化提示词："}}
+{"type": "node_status", "node_id": "p1", "status": "running", "progress": {"phase": "stream", "text": "一只猫在草地上奔跑"}}
+{"type": "node_status", "node_id": "p1", "status": "success", "output": {"kind": "text", "value": "（DryRun 演示）已优化提示词：一只猫在草地上奔跑"}, "raw": {"model": "deepseek-v4-pro", "dry_run": true, "text": "（DryRun 演示）已优化提示词：一只猫在草地上奔跑", "history": [{"role": "user", "content": "输入提示词:\n一只猫在草地上奔跑\n\n优化建议: 更电影感"}, {"role": "assistant", "content": "（DryRun 演示）已优化提示词：一只猫在草地上奔跑"}]}}
+{"type": "node_status", "node_id": "s1", "status": "running"}
+{"type": "node_status", "node_id": "g1", "status": "running"}
+{"type": "node_status", "node_id": "g1", "status": "running", "progress": {"phase": "submit", "text": "（DryRun）提交任务…"}}
+{"type": "node_status", "node_id": "s1", "status": "running", "progress": {"phase": "submit", "text": "（DryRun）提交任务…"}}
+{"type": "node_status", "node_id": "g1", "status": "running", "progress": {"phase": "poll", "text": "（DryRun）生成中…"}}
+{"type": "node_status", "node_id": "s1", "status": "running", "progress": {"phase": "poll", "text": "（DryRun）生成中…"}}
+{"type": "node_status", "node_id": "g1", "status": "success", "output": {"kind": "image", "value": "https://interactive-examples.mdn.mozilla.net/media/cc0-images/grapefruit-slice-332-332.jpg"}, "raw": {"dry_run": true, "image_url": "https://interactive-examples.mdn.mozilla.net/media/cc0-images/grapefruit-slice-332-332.jpg"}}
+{"type": "node_status", "node_id": "s1", "status": "success", "output": {"kind": "video", "value": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"}, "raw": {"dry_run": true, "video_url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"}}
+{"type": "run_end", "status": "success"}

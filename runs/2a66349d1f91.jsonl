@@ -1,0 +1,14 @@
+{"type": "run_start"}
+{"type": "node_status", "node_id": "n_msvgwvb8gf75yr", "status": "queued"}
+{"type": "node_status", "node_id": "n_msvgwvb8gf75yr", "status": "running"}
+{"type": "node_status", "node_id": "n_msvgwvb8gf75yr", "status": "running", "progress": {"phase": "submit", "text": "已提交任务 image_4fab1df3-2482-49ce-b014-f1fb2966abfc"}}
+{"type": "node_status", "node_id": "n_msvgwvb8gf75yr", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msvgwvb8gf75yr", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msvgwvb8gf75yr", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msvgwvb8gf75yr", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msvgwvb8gf75yr", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msvgwvb8gf75yr", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msvgwvb8gf75yr", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msvgwvb8gf75yr", "status": "running", "progress": {"phase": "poll", "text": "任务状态：成功"}}
+{"type": "node_status", "node_id": "n_msvgwvb8gf75yr", "status": "success", "output": {"kind": "image", "value": "https://scapi.net/5a5ba40913934d25b329d42b490d7970.png"}, "raw": {"code": 200, "msg": "成功", "data": {"task_id": "image_4fab1df3-2482-49ce-b014-f1fb2966abfc", "request": {"prompt": "格式与外观：竖屏 9:16，手机第一人称手持拍摄，中景构图，真实纪实质感，自然日光，轻微镜头晃动，手机麦克风收音，略带风噪。\n\n场景：美国农场白天，木围栏、干草地面、旧谷仓、远处蓝天白云，围栏内两只公山羊。\n\n人物：中年美国农场主，穿格子衬衫、牛仔裤、靴子，手持手机在镜头外拍摄，声音从镜头后传来。\n\n动作：\n- 两只公山羊在围栏内对峙，前蹄刨地，互相盯着对方。\n- 它们同时猛地冲向对方，头部正面猛烈撞击，发出沉闷的“砰”一声。\n- 左侧山羊摇晃两下后侧倒在地，不再动弹。\n- 镜头外农场主原本笑着喊：“上啊！”\n- 笑声突然停止，手机镜头猛地向前推近，画面晃动加剧。\n- 农场主愤怒地骂：“他妈的！它真死了？”\n\n对白：\n- 农场主（笑）：“上啊！”\n- 农场主（怒）：“他妈的！它真死了？”\n\n音效：羊蹄刨地声、头部撞击闷响、农场主笑声、脏话、沉重呼吸、远处风声和鸟类叫声。", "size": "auto", "count": "1"}, "status": 2, "result": ["https://scapi.net/5a5ba40913934d25b329d42b490d7970.png"], "created_at": "2026-08-16 15:14:08", "updated_at": "2026-08-16 15:15:14", "count": "1", "unit": null, "message": ""}, "exec_time": 0.148258, "ip": "203.198.250.149"}}
+{"type": "run_end", "status": "success"}

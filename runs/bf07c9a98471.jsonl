@@ -1,0 +1,7 @@
+{"type": "run_start"}
+{"type": "node_status", "node_id": "n_msvavw9t2jk03p", "status": "queued"}
+{"type": "node_status", "node_id": "n_msvavw9t2jk03p", "status": "running"}
+{"type": "node_status", "node_id": "n_msvavw9t2jk03p", "status": "running", "progress": {"phase": "download", "text": "下载图片：https://scapi.net/7362d8f15a0441cda075eac90d14d174.png…"}}
+{"type": "node_status", "node_id": "n_msvavw9t2jk03p", "status": "running", "progress": {"phase": "download", "text": "图片已保存：20260816_124240_2df16f.png（3111.5 KB）"}}
+{"type": "node_status", "node_id": "n_msvavw9t2jk03p", "status": "success", "output": {"kind": "array", "value": "1 项", "items": [{"kind": "image", "name": "20260816_124240_2df16f.png", "url": "/downloads/20260816_124240_2df16f.png", "path": "C:\\mypython\\aivideo\\comfyflow\\downloads\\20260816_124240_2df16f.png", "size": 3186185}], "files": [{"kind": "image", "name": "20260816_124240_2df16f.png", "url": "/downloads/20260816_124240_2df16f.png", "path": "C:\\mypython\\aivideo\\comfyflow\\downloads\\20260816_124240_2df16f.png", "size": 3186185}]}, "raw": {"files": [{"kind": "image", "name": "20260816_124240_2df16f.png", "url": "/downloads/20260816_124240_2df16f.png", "path": "C:\\mypython\\aivideo\\comfyflow\\downloads\\20260816_124240_2df16f.png", "size": 3186185}]}}
+{"type": "run_end", "status": "success"}

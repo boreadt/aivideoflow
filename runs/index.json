@@ -1,0 +1,462 @@
+{
+  "79b8499e94c7": {
+    "run_id": "79b8499e94c7",
+    "created": "2026-08-17 17:24:15",
+    "created_ts": 1786958655.096749,
+    "finished": "2026-08-17 17:24:18",
+    "status": "success",
+    "dry_run": true,
+    "node_count": 3,
+    "error": null
+  },
+  "70a0a8dedeae": {
+    "run_id": "70a0a8dedeae",
+    "created": "2026-08-17 17:24:19",
+    "created_ts": 1786958659.4851575,
+    "finished": "2026-08-17 17:24:22",
+    "status": "success",
+    "dry_run": true,
+    "node_count": 1,
+    "error": null
+  },
+  "4b50ae2665f2": {
+    "run_id": "4b50ae2665f2",
+    "created": "2026-08-17 17:24:22",
+    "created_ts": 1786958662.5020404,
+    "finished": "2026-08-17 17:24:22",
+    "status": "error",
+    "dry_run": true,
+    "node_count": 1,
+    "error": "提示词为空"
+  },
+  "acc3a916c3c7": {
+    "run_id": "acc3a916c3c7",
+    "created": "2026-08-17 19:01:47",
+    "created_ts": 1786964507.2598019,
+    "finished": "2026-08-17 19:02:40",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "cc34a985b257": {
+    "run_id": "cc34a985b257",
+    "created": "2026-08-17 19:22:53",
+    "created_ts": 1786965773.5409129,
+    "finished": "2026-08-17 19:23:22",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "93a553598776": {
+    "run_id": "93a553598776",
+    "created": "2026-08-17 19:26:16",
+    "created_ts": 1786965976.9869745,
+    "finished": "2026-08-17 19:26:45",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "1ec2fd8783e9": {
+    "run_id": "1ec2fd8783e9",
+    "created": "2026-08-18 00:17:30",
+    "created_ts": 1786983450.4272532,
+    "finished": "2026-08-18 00:18:00",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "d4034af244e0": {
+    "run_id": "d4034af244e0",
+    "created": "2026-08-18 00:18:57",
+    "created_ts": 1786983537.5726855,
+    "finished": "2026-08-18 00:19:11",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "8c7e98bfd4c3": {
+    "run_id": "8c7e98bfd4c3",
+    "created": "2026-08-18 00:32:45",
+    "created_ts": 1786984365.7745326,
+    "finished": "2026-08-18 00:33:27",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "ca51d3cb2336": {
+    "run_id": "ca51d3cb2336",
+    "created": "2026-08-18 00:34:52",
+    "created_ts": 1786984492.2118075,
+    "finished": "2026-08-18 00:35:45",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "91acb144f0e9": {
+    "run_id": "91acb144f0e9",
+    "created": "2026-08-18 00:45:44",
+    "created_ts": 1786985144.3690112,
+    "finished": "2026-08-18 00:45:48",
+    "status": "success",
+    "dry_run": true,
+    "node_count": 3,
+    "error": null
+  },
+  "2f9a501a6002": {
+    "run_id": "2f9a501a6002",
+    "created": "2026-08-18 00:45:48",
+    "created_ts": 1786985148.5843484,
+    "finished": "2026-08-18 00:45:48",
+    "status": "error",
+    "dry_run": true,
+    "node_count": 2,
+    "error": "工作流存在循环依赖，涉及节点：p2, s2"
+  },
+  "5dbbada120a4": {
+    "run_id": "5dbbada120a4",
+    "created": "2026-08-18 00:45:48",
+    "created_ts": 1786985148.5928566,
+    "finished": "2026-08-18 00:45:51",
+    "status": "success",
+    "dry_run": true,
+    "node_count": 3,
+    "error": null
+  },
+  "5154e149c4e7": {
+    "run_id": "5154e149c4e7",
+    "created": "2026-08-18 00:45:52",
+    "created_ts": 1786985152.977268,
+    "finished": "2026-08-18 00:45:55",
+    "status": "success",
+    "dry_run": true,
+    "node_count": 1,
+    "error": null
+  },
+  "2e1dd3761a9b": {
+    "run_id": "2e1dd3761a9b",
+    "created": "2026-08-18 00:45:55",
+    "created_ts": 1786985155.997341,
+    "finished": "2026-08-18 00:45:56",
+    "status": "error",
+    "dry_run": true,
+    "node_count": 1,
+    "error": "提示词为空"
+  },
+  "2fa2058a0699": {
+    "run_id": "2fa2058a0699",
+    "created": "2026-08-18 00:48:39",
+    "created_ts": 1786985319.1934958,
+    "finished": "2026-08-18 00:48:50",
+    "status": "error",
+    "dry_run": false,
+    "node_count": 1,
+    "error": "HTTPSConnectionPool(host='api.wuyinkeji.com', port=443): Max retries exceeded with url: /api/async/image_gpt?key=HkXFx3Ud7fwklq0swsbueLiP2g (Caused by NameResolutionError(\"HTTPSConnection(host='api.wuyinkeji.com', port=443): Failed to resolve 'api.wuyinkeji.com' ([Errno 11001] getaddrinfo failed)\"))"
+  },
+  "c17745a6edbc": {
+    "run_id": "c17745a6edbc",
+    "created": "2026-08-18 00:49:17",
+    "created_ts": 1786985357.8714066,
+    "finished": "2026-08-18 00:50:01",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "6534b73e7686": {
+    "run_id": "6534b73e7686",
+    "created": "2026-08-18 00:53:09",
+    "created_ts": 1786985589.668927,
+    "finished": "2026-08-18 00:53:38",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "a8bf06be95b0": {
+    "run_id": "a8bf06be95b0",
+    "created": "2026-08-18 00:54:35",
+    "created_ts": 1786985675.0275156,
+    "finished": "2026-08-18 00:54:48",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "aed96b44dbb1": {
+    "run_id": "aed96b44dbb1",
+    "created": "2026-08-18 00:55:57",
+    "created_ts": 1786985757.2597334,
+    "finished": "2026-08-18 00:55:58",
+    "status": "error",
+    "dry_run": false,
+    "node_count": 1,
+    "error": "提交失败：请求密钥KEY不正确！"
+  },
+  "841cb72ec696": {
+    "run_id": "841cb72ec696",
+    "created": "2026-08-18 00:56:25",
+    "created_ts": 1786985785.5168784,
+    "finished": "2026-08-18 00:56:26",
+    "status": "error",
+    "dry_run": false,
+    "node_count": 1,
+    "error": "提交失败：请求密钥KEY不正确！"
+  },
+  "726bbdffe4bc": {
+    "run_id": "726bbdffe4bc",
+    "created": "2026-08-18 01:02:24",
+    "created_ts": 1786986144.2875373,
+    "finished": "2026-08-18 01:02:28",
+    "status": "success",
+    "dry_run": true,
+    "node_count": 3,
+    "error": null
+  },
+  "784a1d7db1e1": {
+    "run_id": "784a1d7db1e1",
+    "created": "2026-08-18 01:02:28",
+    "created_ts": 1786986148.525252,
+    "finished": "2026-08-18 01:02:28",
+    "status": "error",
+    "dry_run": true,
+    "node_count": 2,
+    "error": "工作流存在循环依赖，涉及节点：p2, s2"
+  },
+  "7692a36932d2": {
+    "run_id": "7692a36932d2",
+    "created": "2026-08-18 01:02:28",
+    "created_ts": 1786986148.5372877,
+    "finished": "2026-08-18 01:02:31",
+    "status": "success",
+    "dry_run": true,
+    "node_count": 3,
+    "error": null
+  },
+  "5e426f103e91": {
+    "run_id": "5e426f103e91",
+    "created": "2026-08-18 01:02:32",
+    "created_ts": 1786986152.9185493,
+    "finished": "2026-08-18 01:02:35",
+    "status": "success",
+    "dry_run": true,
+    "node_count": 1,
+    "error": null
+  },
+  "db19489ac655": {
+    "run_id": "db19489ac655",
+    "created": "2026-08-18 01:02:35",
+    "created_ts": 1786986155.9334939,
+    "finished": "2026-08-18 01:02:35",
+    "status": "error",
+    "dry_run": true,
+    "node_count": 1,
+    "error": "提示词为空"
+  },
+  "df1cddf23cf5": {
+    "run_id": "df1cddf23cf5",
+    "created": "2026-08-18 01:03:18",
+    "created_ts": 1786986198.9919271,
+    "finished": "2026-08-18 01:03:23",
+    "status": "success",
+    "dry_run": true,
+    "node_count": 3,
+    "error": null
+  },
+  "9d6ec9461998": {
+    "run_id": "9d6ec9461998",
+    "created": "2026-08-18 01:03:23",
+    "created_ts": 1786986203.2185252,
+    "finished": "2026-08-18 01:03:23",
+    "status": "error",
+    "dry_run": true,
+    "node_count": 2,
+    "error": "工作流存在循环依赖，涉及节点：p2, s2"
+  },
+  "213494196d91": {
+    "run_id": "213494196d91",
+    "created": "2026-08-18 01:03:23",
+    "created_ts": 1786986203.2268267,
+    "finished": "2026-08-18 01:03:26",
+    "status": "success",
+    "dry_run": true,
+    "node_count": 3,
+    "error": null
+  },
+  "5e2c882ace48": {
+    "run_id": "5e2c882ace48",
+    "created": "2026-08-18 01:03:27",
+    "created_ts": 1786986207.6499496,
+    "finished": "",
+    "status": "running",
+    "dry_run": true,
+    "node_count": 1,
+    "error": null
+  },
+  "ec6c7321a004": {
+    "run_id": "ec6c7321a004",
+    "created": "2026-08-18 01:03:30",
+    "created_ts": 1786986210.6598477,
+    "finished": "2026-08-18 01:03:30",
+    "status": "error",
+    "dry_run": true,
+    "node_count": 1,
+    "error": "提示词为空"
+  },
+  "e9c8f6e9a116": {
+    "run_id": "e9c8f6e9a116",
+    "created": "2026-08-18 01:07:50",
+    "created_ts": 1786986470.1766028,
+    "finished": "2026-08-18 01:07:58",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "10bb390f61aa": {
+    "run_id": "10bb390f61aa",
+    "created": "2026-08-18 01:09:26",
+    "created_ts": 1786986566.8091862,
+    "finished": "2026-08-18 01:09:41",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "f1b8ecdc8696": {
+    "run_id": "f1b8ecdc8696",
+    "created": "2026-08-18 01:13:03",
+    "created_ts": 1786986783.6675544,
+    "finished": "2026-08-18 01:13:57",
+    "status": "error",
+    "dry_run": false,
+    "node_count": 1,
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  "31b739364208": {
+    "run_id": "31b739364208",
+    "created": "2026-08-18 01:14:44",
+    "created_ts": 1786986884.820835,
+    "finished": "2026-08-18 01:15:46",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "d551c6ab9cbf": {
+    "run_id": "d551c6ab9cbf",
+    "created": "2026-08-18 01:17:49",
+    "created_ts": 1786987069.681191,
+    "finished": "2026-08-18 01:18:02",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "3473dde58645": {
+    "run_id": "3473dde58645",
+    "created": "2026-08-18 01:18:36",
+    "created_ts": 1786987116.8595,
+    "finished": "2026-08-18 01:20:02",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "6713da29fef9": {
+    "run_id": "6713da29fef9",
+    "created": "2026-08-18 01:19:45",
+    "created_ts": 1786987185.9713502,
+    "finished": "2026-08-18 01:20:50",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "4e1b52777246": {
+    "run_id": "4e1b52777246",
+    "created": "2026-08-18 01:21:32",
+    "created_ts": 1786987292.8334122,
+    "finished": "2026-08-18 01:21:36",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "1dfba839f14e": {
+    "run_id": "1dfba839f14e",
+    "created": "2026-08-18 01:22:20",
+    "created_ts": 1786987340.922052,
+    "finished": "2026-08-18 01:22:31",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  },
+  "f3868098c410": {
+    "run_id": "f3868098c410",
+    "created": "2026-08-18 01:30:04",
+    "created_ts": 1786987804.1938186,
+    "finished": "2026-08-18 01:30:08",
+    "status": "success",
+    "dry_run": true,
+    "node_count": 3,
+    "error": null
+  },
+  "bd7799715652": {
+    "run_id": "bd7799715652",
+    "created": "2026-08-18 01:30:08",
+    "created_ts": 1786987808.4109585,
+    "finished": "2026-08-18 01:30:08",
+    "status": "error",
+    "dry_run": true,
+    "node_count": 2,
+    "error": "工作流存在循环依赖，涉及节点：p2, s2"
+  },
+  "c37d8028f97d": {
+    "run_id": "c37d8028f97d",
+    "created": "2026-08-18 01:30:08",
+    "created_ts": 1786987808.4159591,
+    "finished": "2026-08-18 01:30:11",
+    "status": "success",
+    "dry_run": true,
+    "node_count": 3,
+    "error": null
+  },
+  "77f4b3b7d6bf": {
+    "run_id": "77f4b3b7d6bf",
+    "created": "2026-08-18 01:30:12",
+    "created_ts": 1786987812.800077,
+    "finished": "2026-08-18 01:30:15",
+    "status": "success",
+    "dry_run": true,
+    "node_count": 1,
+    "error": null
+  },
+  "dbb1a51edde5": {
+    "run_id": "dbb1a51edde5",
+    "created": "2026-08-18 01:30:15",
+    "created_ts": 1786987815.8160012,
+    "finished": "2026-08-18 01:30:15",
+    "status": "error",
+    "dry_run": true,
+    "node_count": 1,
+    "error": "提示词为空"
+  },
+  "06b3944c410a": {
+    "run_id": "06b3944c410a",
+    "created": "2026-08-18 01:34:02",
+    "created_ts": 1786988042.717119,
+    "finished": "2026-08-18 01:43:05",
+    "status": "success",
+    "dry_run": false,
+    "node_count": 1,
+    "error": null
+  }
+}

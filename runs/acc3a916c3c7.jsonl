@@ -1,0 +1,14 @@
+{"type": "run_start"}
+{"type": "node_status", "node_id": "n_msx4hqfoajv3y9", "status": "queued"}
+{"type": "node_status", "node_id": "n_msx4hqfoajv3y9", "status": "running"}
+{"type": "node_status", "node_id": "n_msx4hqfoajv3y9", "status": "running", "progress": {"phase": "submit", "text": "已提交任务 image_69c07876-044d-4e5c-aa0a-0ffb8ee70487"}}
+{"type": "node_status", "node_id": "n_msx4hqfoajv3y9", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msx4hqfoajv3y9", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msx4hqfoajv3y9", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msx4hqfoajv3y9", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msx4hqfoajv3y9", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msx4hqfoajv3y9", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msx4hqfoajv3y9", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msx4hqfoajv3y9", "status": "running", "progress": {"phase": "poll", "text": "任务状态：成功"}}
+{"type": "node_status", "node_id": "n_msx4hqfoajv3y9", "status": "success", "output": {"kind": "image", "value": "https://scapi.net/7b76ff7ce7a44b468e616fd728e323dc.png"}, "raw": {"code": 200, "msg": "成功", "data": {"task_id": "image_69c07876-044d-4e5c-aa0a-0ffb8ee70487", "request": {"prompt": "呃一名青年男子坐在电竞椅上看着年轻的电脑屏幕上写着几个字恭喜你获得5次免费穿越机会", "size": "9:16", "count": "1"}, "status": 2, "result": ["https://scapi.net/7b76ff7ce7a44b468e616fd728e323dc.png"], "created_at": "2026-08-17 19:01:48", "updated_at": "2026-08-17 19:02:37", "count": "1", "unit": null, "message": ""}, "exec_time": 0.14232, "ip": "223.91.115.124"}}
+{"type": "run_end", "status": "success"}

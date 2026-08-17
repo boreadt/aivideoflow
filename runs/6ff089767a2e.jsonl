@@ -1,0 +1,2 @@
+{"type": "run_start"}
+{"type": "run_end", "status": "error", "error": "工作流存在循环依赖，涉及节点：p2, s2"}

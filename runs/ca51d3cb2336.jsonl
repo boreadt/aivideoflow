@@ -1,0 +1,14 @@
+{"type": "run_start"}
+{"type": "node_status", "node_id": "n_msxgf8hg93y4l8", "status": "queued"}
+{"type": "node_status", "node_id": "n_msxgf8hg93y4l8", "status": "running"}
+{"type": "node_status", "node_id": "n_msxgf8hg93y4l8", "status": "running", "progress": {"phase": "submit", "text": "已提交任务 image_e66a68f5-f73d-49eb-a7a9-ae5495d06ec5"}}
+{"type": "node_status", "node_id": "n_msxgf8hg93y4l8", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msxgf8hg93y4l8", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msxgf8hg93y4l8", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msxgf8hg93y4l8", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msxgf8hg93y4l8", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msxgf8hg93y4l8", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msxgf8hg93y4l8", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msxgf8hg93y4l8", "status": "running", "progress": {"phase": "poll", "text": "任务状态：成功"}}
+{"type": "node_status", "node_id": "n_msxgf8hg93y4l8", "status": "success", "output": {"kind": "image", "value": "https://scapi.net/ccd66a40fd6842d8a108a233f45c7c87.png"}, "raw": {"code": 200, "msg": "成功", "data": {"task_id": "image_e66a68f5-f73d-49eb-a7a9-ae5495d06ec5", "request": {"prompt": "一名20岁出头的青年男子，黑色短发，身穿深灰色连帽卫衣，坐在黑红色电竞椅上，身体微微前倾，右手搭在鼠标上，目光专注地看向电脑屏幕；电脑屏幕清晰显示发光文字“恭喜你获得5次免费穿越机会”；昏暗电竞房内，背景有蓝色RGB氛围灯带与电脑主机，屏幕冷白蓝光映亮男子侧脸轮廓；中近景半身，人物位于画面左侧三分处，电脑屏幕位于画面右侧并预留视线空间；从人物侧后方平视拍摄，50mm标准镜头，固定机位；冷色调5600K，主光源为显示器冷白蓝光，辅以冷色LED轮廓光，固定焦点落在男子侧脸与屏幕文字上，背景轻微虚化；电影感写实风格，16:9宽屏，4K。负面提示词：低分辨率、模糊、扭曲人脸、多余肢体、额外水印、画面变形。", "size": "auto", "count": "1"}, "status": 2, "result": ["https://scapi.net/ccd66a40fd6842d8a108a233f45c7c87.png"], "created_at": "2026-08-18 00:34:54", "updated_at": "2026-08-18 00:35:40", "count": "1", "unit": null, "message": ""}, "exec_time": 0.139483, "ip": "223.91.115.124"}}
+{"type": "run_end", "status": "success"}

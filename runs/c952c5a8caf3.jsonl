@@ -1,0 +1,7 @@
+{"type": "run_start"}
+{"type": "node_status", "node_id": "n_msuipm2nqjokcc", "status": "queued"}
+{"type": "node_status", "node_id": "n_msuipm2nqjokcc", "status": "running"}
+{"type": "node_status", "node_id": "n_msuipm2nqjokcc", "status": "running", "progress": {"phase": "stream", "text": "（DryRun 演示）已优化提示词："}}
+{"type": "node_status", "node_id": "n_msuipm2nqjokcc", "status": "running", "progress": {"phase": "stream", "text": "一只橘猫在夕阳下的海边奔跑，电影感，慢镜头"}}
+{"type": "node_status", "node_id": "n_msuipm2nqjokcc", "status": "success", "output": {"kind": "text", "value": "（DryRun 演示）已优化提示词：一只橘猫在夕阳下的海边奔跑，电影感，慢镜头"}, "raw": {"model": "deepseek-v4-pro", "dry_run": true, "text": "（DryRun 演示）已优化提示词：一只橘猫在夕阳下的海边奔跑，电影感，慢镜头"}}
+{"type": "run_end", "status": "success"}

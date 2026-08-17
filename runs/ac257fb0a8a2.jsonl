@@ -1,0 +1,7 @@
+{"type": "run_start"}
+{"type": "node_status", "node_id": "h1", "status": "queued"}
+{"type": "node_status", "node_id": "h1", "status": "running"}
+{"type": "node_status", "node_id": "h1", "status": "running", "progress": {"phase": "stream", "text": "（DryRun 演示）已优化提示词："}}
+{"type": "node_status", "node_id": "h1", "status": "running", "progress": {"phase": "stream", "text": "历史测试"}}
+{"type": "node_status", "node_id": "h1", "status": "success", "output": {"kind": "text", "value": "（DryRun 演示）已优化提示词：历史测试"}, "raw": {"model": "deepseek-v4-pro", "dry_run": true, "text": "（DryRun 演示）已优化提示词：历史测试"}}
+{"type": "run_end", "status": "success"}

@@ -1,0 +1,5 @@
+{"type": "run_start"}
+{"type": "node_status", "node_id": "n_msxgw162qnqdoc", "status": "queued"}
+{"type": "node_status", "node_id": "n_msxgw162qnqdoc", "status": "running"}
+{"type": "node_status", "node_id": "n_msxgw162qnqdoc", "status": "error", "error": "ConnectionError: HTTPSConnectionPool(host='api.wuyinkeji.com', port=443): Max retries exceeded with url: /api/async/image_gpt?key=HkXFx3Ud7fwklq0swsbueLiP2g (Caused by NameResolutionError(\"HTTPSConnection(host='api.wuyinkeji.com', port=443): Failed to resolve 'api.wuyinkeji.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"type": "run_end", "status": "error", "error": "HTTPSConnectionPool(host='api.wuyinkeji.com', port=443): Max retries exceeded with url: /api/async/image_gpt?key=HkXFx3Ud7fwklq0swsbueLiP2g (Caused by NameResolutionError(\"HTTPSConnection(host='api.wuyinkeji.com', port=443): Failed to resolve 'api.wuyinkeji.com' ([Errno 11001] getaddrinfo failed)\"))"}

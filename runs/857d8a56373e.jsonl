@@ -1,0 +1,20 @@
+{"type": "run_start"}
+{"type": "node_status", "node_id": "n_msui7229h1ipk0", "status": "queued"}
+{"type": "node_status", "node_id": "n_msui7229ztl0bg", "status": "queued"}
+{"type": "node_status", "node_id": "n_msui7229q7pq45", "status": "queued"}
+{"type": "node_status", "node_id": "n_msui72299mu9fa", "status": "queued"}
+{"type": "node_status", "node_id": "n_msui7229h1ipk0", "status": "running"}
+{"type": "node_status", "node_id": "n_msui7229h1ipk0", "status": "running", "progress": {"phase": "stream", "text": "（DryRun 演示）已优化提示词："}}
+{"type": "node_status", "node_id": "n_msui7229h1ipk0", "status": "running", "progress": {"phase": "stream", "text": "一只橘猫在夕阳下的海边奔跑，电影感，慢镜头"}}
+{"type": "node_status", "node_id": "n_msui7229h1ipk0", "status": "success", "output": {"kind": "text", "value": "（DryRun 演示）已优化提示词：一只橘猫在夕阳下的海边奔跑，电影感，慢镜头"}, "raw": {"model": "deepseek-v4-pro", "dry_run": true, "text": "（DryRun 演示）已优化提示词：一只橘猫在夕阳下的海边奔跑，电影感，慢镜头"}}
+{"type": "node_status", "node_id": "n_msui7229ztl0bg", "status": "running"}
+{"type": "node_status", "node_id": "n_msui7229ztl0bg", "status": "running", "progress": {"phase": "submit", "text": "（DryRun）提交任务…"}}
+{"type": "node_status", "node_id": "n_msui7229q7pq45", "status": "running"}
+{"type": "node_status", "node_id": "n_msui7229q7pq45", "status": "running", "progress": {"phase": "submit", "text": "（DryRun）提交任务…"}}
+{"type": "node_status", "node_id": "n_msui7229q7pq45", "status": "running", "progress": {"phase": "poll", "text": "（DryRun）生成中…"}}
+{"type": "node_status", "node_id": "n_msui7229ztl0bg", "status": "running", "progress": {"phase": "poll", "text": "（DryRun）生成中…"}}
+{"type": "node_status", "node_id": "n_msui7229q7pq45", "status": "success", "output": {"kind": "image", "value": "https://interactive-examples.mdn.mozilla.net/media/cc0-images/grapefruit-slice-332-332.jpg"}, "raw": {"dry_run": true, "image_url": "https://interactive-examples.mdn.mozilla.net/media/cc0-images/grapefruit-slice-332-332.jpg"}}
+{"type": "node_status", "node_id": "n_msui7229ztl0bg", "status": "success", "output": {"kind": "video", "value": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"}, "raw": {"dry_run": true, "video_url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"}}
+{"type": "node_status", "node_id": "n_msui72299mu9fa", "status": "running"}
+{"type": "node_status", "node_id": "n_msui72299mu9fa", "status": "success", "output": {"kind": "file", "value": "已保存 2 个文件", "files": [{"kind": "video", "name": "（DryRun）未实际保存", "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4", "path": "", "size": 0}, {"kind": "image", "name": "（DryRun）未实际保存", "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-images/grapefruit-slice-332-332.jpg", "path": "", "size": 0}]}, "raw": {"files": [{"kind": "video", "name": "（DryRun）未实际保存", "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4", "path": "", "size": 0}, {"kind": "image", "name": "（DryRun）未实际保存", "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-images/grapefruit-slice-332-332.jpg", "path": "", "size": 0}]}}
+{"type": "run_end", "status": "success"}

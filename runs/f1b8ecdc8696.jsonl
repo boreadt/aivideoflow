@@ -1,0 +1,11 @@
+{"type": "run_start"}
+{"type": "node_status", "node_id": "n_msxhsek2lf4n2n", "status": "queued"}
+{"type": "node_status", "node_id": "n_msxhsek2lf4n2n", "status": "running"}
+{"type": "node_status", "node_id": "n_msxhsek2lf4n2n", "status": "running", "progress": {"phase": "submit", "text": "已提交任务 image_53eabdc6-f035-404a-8424-fe3a69b64add"}}
+{"type": "node_status", "node_id": "n_msxhsek2lf4n2n", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msxhsek2lf4n2n", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msxhsek2lf4n2n", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msxhsek2lf4n2n", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msxhsek2lf4n2n", "status": "running", "progress": {"phase": "poll", "text": "任务状态：排队中"}}
+{"type": "node_status", "node_id": "n_msxhsek2lf4n2n", "status": "error", "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}
+{"type": "run_end", "status": "error", "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}

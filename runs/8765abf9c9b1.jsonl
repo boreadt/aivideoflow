@@ -1,0 +1,7 @@
+{"type": "run_start"}
+{"type": "node_status", "node_id": "s3", "status": "queued"}
+{"type": "node_status", "node_id": "s3", "status": "running"}
+{"type": "node_status", "node_id": "s3", "status": "running", "progress": {"phase": "submit", "text": "（DryRun）提交任务…"}}
+{"type": "node_status", "node_id": "s3", "status": "running", "progress": {"phase": "poll", "text": "（DryRun）生成中…"}}
+{"type": "node_status", "node_id": "s3", "status": "success", "output": {"kind": "video", "value": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"}, "raw": {"dry_run": true, "video_url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"}}
+{"type": "run_end", "status": "success"}

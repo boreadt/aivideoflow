@@ -1,0 +1,5 @@
+{"type": "run_start"}
+{"type": "node_status", "node_id": "s3", "status": "queued"}
+{"type": "node_status", "node_id": "s3", "status": "running"}
+{"type": "node_status", "node_id": "s3", "status": "error", "error": "提示词为空"}
+{"type": "run_end", "status": "error", "error": "提示词为空"}

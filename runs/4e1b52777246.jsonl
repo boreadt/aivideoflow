@@ -1,0 +1,7 @@
+{"type": "run_start"}
+{"type": "node_status", "node_id": "n_msxi3b582fnm4o", "status": "queued"}
+{"type": "node_status", "node_id": "n_msxi3b582fnm4o", "status": "running"}
+{"type": "node_status", "node_id": "n_msxi3b582fnm4o", "status": "running", "progress": {"phase": "download", "text": "下载视频：https://scapi.net/agent/v8/v1/video/content?token=dhxBZUIwNR…"}}
+{"type": "node_status", "node_id": "n_msxi3b582fnm4o", "status": "running", "progress": {"phase": "download", "text": "视频已保存：20260818_012135_42c74c.mp4（925.7 KB）"}}
+{"type": "node_status", "node_id": "n_msxi3b582fnm4o", "status": "success", "output": {"kind": "array", "value": "1 项", "items": [{"kind": "video", "name": "20260818_012135_42c74c.mp4", "url": "/downloads/20260818_012135_42c74c.mp4", "path": "C:\\mypython\\aivideo\\comfyflow\\downloads\\20260818_012135_42c74c.mp4", "size": 947959}], "files": [{"kind": "video", "name": "20260818_012135_42c74c.mp4", "url": "/downloads/20260818_012135_42c74c.mp4", "path": "C:\\mypython\\aivideo\\comfyflow\\downloads\\20260818_012135_42c74c.mp4", "size": 947959}]}, "raw": {"files": [{"kind": "video", "name": "20260818_012135_42c74c.mp4", "url": "/downloads/20260818_012135_42c74c.mp4", "path": "C:\\mypython\\aivideo\\comfyflow\\downloads\\20260818_012135_42c74c.mp4", "size": 947959}]}}
+{"type": "run_end", "status": "success"}
